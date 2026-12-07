@@ -1,0 +1,24 @@
+{
+  "schema_version": "phynectra-entity-index/1",
+  "version": "2026-12-07.1",
+  "entries": [
+    {
+      "id": "waveshare-st3025",
+      "label": "Waveshare ST3025",
+      "entry": "https://github.com/phynectra/st3025-physical-asset/tree/main/entities/actuators/waveshare-st3025",
+      "metadata": "https://raw.githubusercontent.com/phynectra/st3025-physical-asset/main/entities/actuators/waveshare-st3025/entity.json"
+    },
+    {
+      "id": "rotacaster-r2-1258-95-s10",
+      "label": "Rotacaster R2-1258-95/S10",
+      "entry": "https://github.com/phynectra/wheel-ground-contact-assets/tree/main/entities/mechanical/rotacaster-r2-1258-95-s10",
+      "metadata": "https://raw.githubusercontent.com/phynectra/wheel-ground-contact-assets/main/entities/mechanical/rotacaster-r2-1258-95-s10/entity.json"
+    },
+    {
+      "id": "the-robot-studio-so-101",
+      "label": "The Robot Studio SO-101",
+      "entry": "./entities/robots/the-robot-studio-so-101/README.md",
+      "metadata": "./entities/robots/the-robot-studio-so-101/entity.json"
+    }
+  ]
+}

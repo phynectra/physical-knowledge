@@ -1,0 +1,87 @@
+{
+  "schema_version": "phynectra-entity-distribution/1",
+  "distribution_id": "the-robot-studio-so-101",
+  "version": "2026-12-07.1",
+  "published_product_id": null,
+  "entity": {
+    "manufacturer": "The Robot Studio (open hardware design)",
+    "name": "SO-101",
+    "model": "SO-101",
+    "class": "robot arm design",
+    "hardware_revision": null,
+    "as_built_configuration": null
+  },
+  "website": [
+    {
+      "kind": "evidence",
+      "id": "robotstudio-so101-playground-identified-model-p04",
+      "url": "https://phynectra.com/en/evidence/robotstudio-so101-playground-identified-model-p04"
+    }
+  ],
+  "assets": [
+    {
+      "kind": "runnable_model",
+      "url": "https://phynectra.com/downloads/so101-playground-identified-mujoco-p04.zip",
+      "sha256": "bbc94c905034dcc52b4f9a7e97ed53035dddaf864a30a5fb0a51ab673e2989c1",
+      "engine": "MuJoCo 3.3.7",
+      "dependencies": {
+        "python": "3.12.14",
+        "numpy": "2.5.5"
+      },
+      "upstream": {
+        "menagerie": {
+          "revision": "79a68d43c43bf2a2b281495be4c0fe7759506db2",
+          "license": "Apache-2.0"
+        },
+        "playground": {
+          "revision": "aa1af6a205ce9c58fa95e68ba21a6e5a6fd042d8",
+          "license": "Apache-2.0"
+        }
+      },
+      "validation": {
+        "type": "synthetic_software_run",
+        "steps": 200,
+        "step_s": 0.005,
+        "actuator_names": [
+          "shoulder_pan",
+          "shoulder_lift",
+          "elbow_flex",
+          "wrist_flex",
+          "wrist_roll",
+          "gripper"
+        ],
+        "simulated_effort_limit_Nm": 2.943,
+        "limit_basis": "cited stall rating",
+        "units": {
+          "position": "rad",
+          "velocity": "rad/s",
+          "effort": "N m"
+        }
+      },
+      "file_rights": "See embedded LICENSES.md",
+      "handling": "link existing verified release"
+    }
+  ],
+  "related_entities": [
+    {
+      "name": "FEETECH ST-3215-C001",
+      "relation": "specific proposed configuration in a public benchmark",
+      "supply_V": 7.4,
+      "control_mode": "position",
+      "as_built_validated": false,
+      "source": "https://abascaler.com/benchmarks/open-robot-joints/"
+    }
+  ],
+  "gaps": [
+    "independent physical validation split",
+    "exact as-built hardware",
+    "unit-specific end voltage, gains and output angles",
+    "thermals or dynamics outside the disclosed setup"
+  ],
+  "contact": "contact@phynectra.com",
+  "distribution_terms": {
+    "documentation_and_metadata": "CC BY 4.0 for original Phynectra material in this entity directory",
+    "attribution": "Phynectra Robotics",
+    "scope": "See LICENSES.md for the included files and original third-party terms."
+  }
+}
