@@ -1,15 +1,21 @@
-# The Robot Studio SO-101 | MuJoCo baseline and validation checklist
+# The Robot Studio SO-101 Follower — V2 Canonical Index & Simulation Reference
 
-Start from a pinned whole-arm MJCF and the Playground joint gains. Use this package to establish a simulation baseline and identify which of your hardware conclusions need measured evidence.
+- **Phynectra Entity ID**: `phynectra:entity:the-robot-studio:so101-follower` (`version: 1`)
+- **Pinned Simulation Asset**: `phynectra:robotics:so101-follower` (`version: M05-A01-RC2`)
+- **URDF Calibration Crosswalk**: `phynectra:robotics:soarm100-so101-urdf-calibration-crosswalk` (`version: M06-K01`)
+- **Canonical Page**: https://phynectra.com/en/entities/the-robot-studio-so-101?version=1
+- **Machine Discovery**: https://phynectra.com/.well-known/phynectra.json
+- **Metadata License**: `CC-BY-4.0` (upstream MuJoCo Menagerie / Playground models remain `Apache-2.0`)
 
-1. Download the [existing Phynectra public model ZIP](https://phynectra.com/downloads/so101-playground-identified-mujoco-p04.zip) and check its SHA-256 against [the entity record](entity.json). The ZIP includes the pinned Menagerie geometry, Playground settings, separate licenses and a runnable example.
-2. In Python 3.12 install `mujoco==3.3.7` and `numpy==2.5.5`. Extract the archive and run `python run.py` from its root.
-3. Check the synthetic sample against the bundled `verification.json`. The six named actuators include the gripper. The reference has 200 steps at 0.005 s. Target angles are in rad, velocities in rad/s, and simulated effort in N·m.
+## Evidence Role & Boundaries
 
-This package used a Menagerie arm scene with a Playground gain overlay. The sample omits the full Playground tabletop/cameras. The 2.943 N·m limit was computed from a cited stall rating. Confirm the actual servo, voltage and mechanics before using it for hardware sizing. The published replay checks synthetic software behavior. The original fitting logs and an independent physical validation split are still unverified for this package.
+- **Upstream open simulation models**: Links to pinned `MuJoCo Menagerie` (`robotstudio_so101`) and `SO-ARM100` / `LeRobot` URDF calibration crosswalks (`Apache-2.0`) without duplicating upstream meshes.
+- **Phynectra synthetic verification**: 6-DOF synthetic simulation smoke test (`M05-A01-RC2`).
+- **Not verified**: Physical hardware sim-to-real validation on exact `FEETECH ST-3215-C001` 7.4 V / `C044` / `C046` variants, firmware acceleration profiles, and reversal backlash (tracked in ongoing public-data offline actuator validation).
 
-For an exact **ST-3215-C001, 7.4 V, position-control** tracking or reversal test, obtain measured end-voltage, actual firmware/gains, loads, a calibrated output angle and whole held-out trajectories. Treat BAM's family fits as a comparison baseline. The Abascaler design describes a planned benchmark. [Benchmark design and status](https://abascaler.com/benchmarks/open-robot-joints/)
+## Fetch Exact Version via Phynectra V2 API
 
-[Machine-readable record](entity.json) · [Sources and configuration alternatives](SOURCES.md) · [Phynectra evidence page](https://phynectra.com/en/evidence/robotstudio-so101-playground-identified-model-p04) · [Request a missing condition or model](https://phynectra.com/en/request?intent=buy-model&entry=simulation&utm_source=github&utm_campaign=entity_distribution_m01&utm_content=so-101-github) · [Contact Phynectra Robotics](mailto:contact@phynectra.com)
-
-[File-level license](LICENSES.md)
+```bash
+curl -sS "https://phynectra.com/api/v1/catalog/entities/the-robot-studio-so-101?version=1"
+curl -sS "https://phynectra.com/api/v1/catalog/knowledge/so101-follower-menagerie?version=M05-A01-RC2"
+```

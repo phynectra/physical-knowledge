@@ -1,24 +1,62 @@
 {
   "schema_version": "phynectra-entity-index/1",
-  "version": "2026-12-07.1",
+  "version": "2026-12-09.1",
+  "phynectra_v2": {
+    "website": "https://phynectra.com",
+    "discovery": "https://phynectra.com/.well-known/phynectra.json",
+    "openapi": "https://phynectra.com/openapi.json",
+    "machine_docs": "https://phynectra.com/machine",
+    "search_endpoint": "https://phynectra.com/api/v1/catalog/search?q={query}"
+  },
   "entries": [
     {
       "id": "waveshare-st3025",
       "label": "Waveshare ST3025",
-      "entry": "https://github.com/phynectra/st3025-physical-asset/tree/main/entities/actuators/waveshare-st3025",
-      "metadata": "https://raw.githubusercontent.com/phynectra/st3025-physical-asset/main/entities/actuators/waveshare-st3025/entity.json"
+      "category": "actuators",
+      "phynectra_entity_id": "phynectra:entity:waveshare:24702",
+      "phynectra_entity_version": "1",
+      "phynectra_asset_id": "phynectra:robotics:waveshare-st3025-m6",
+      "phynectra_asset_version": "M05-A01-RC2",
+      "entry": "./entities/actuators/waveshare-st3025/README.md",
+      "metadata": "./entities/actuators/waveshare-st3025/asset.json",
+      "executable_kit": "https://github.com/phynectra/st3025-physical-asset",
+      "canonical_url": "https://phynectra.com/en/entities/waveshare-st3025?version=1",
+      "api_url": "https://phynectra.com/api/v1/catalog/entities/waveshare-st3025?version=1"
     },
     {
-      "id": "rotacaster-r2-1258-95-s10",
-      "label": "Rotacaster R2-1258-95/S10",
-      "entry": "https://github.com/phynectra/wheel-ground-contact-assets/tree/main/entities/mechanical/rotacaster-r2-1258-95-s10",
-      "metadata": "https://raw.githubusercontent.com/phynectra/wheel-ground-contact-assets/main/entities/mechanical/rotacaster-r2-1258-95-s10/entity.json"
+      "id": "feetech-hd-1910-c001",
+      "label": "FEETECH HD-1910-C001",
+      "category": "actuators",
+      "phynectra_entity_id": "v1-part:701126875f6c15c45d5dd9ec6f5ed38b",
+      "phynectra_entity_version": "v80",
+      "entry": "./entities/actuators/feetech-hd-1910-c001/README.md",
+      "metadata": "./entities/actuators/feetech-hd-1910-c001/asset.json",
+      "canonical_url": "https://phynectra.com/en/entities/v1-9b15cf5bcb77d384794b8c2c?version=v80",
+      "api_url": "https://phynectra.com/api/v1/catalog/entities/v1-part:701126875f6c15c45d5dd9ec6f5ed38b?version=v80"
     },
     {
       "id": "the-robot-studio-so-101",
       "label": "The Robot Studio SO-101",
+      "category": "robots",
+      "phynectra_entity_id": "phynectra:entity:the-robot-studio:so101-follower",
+      "phynectra_entity_version": "1",
+      "phynectra_asset_id": "phynectra:robotics:so101-follower",
+      "phynectra_asset_version": "M05-A01-RC2",
       "entry": "./entities/robots/the-robot-studio-so-101/README.md",
-      "metadata": "./entities/robots/the-robot-studio-so-101/entity.json"
+      "metadata": "./entities/robots/the-robot-studio-so-101/asset.json",
+      "canonical_url": "https://phynectra.com/en/entities/the-robot-studio-so-101?version=1",
+      "api_url": "https://phynectra.com/api/v1/catalog/entities/the-robot-studio-so-101?version=1"
+    },
+    {
+      "id": "rotacaster-r2-1258-95-s10",
+      "label": "Rotacaster R2-1258-95/S10",
+      "category": "mechanical",
+      "phynectra_entity_id": "phynectra:entity:rotacaster:r2-1258-95-s10",
+      "phynectra_entity_version": "1",
+      "entry": "https://github.com/phynectra/wheel-ground-contact-assets/tree/main/entities/mechanical/rotacaster-r2-1258-95-s10",
+      "metadata": "https://raw.githubusercontent.com/phynectra/wheel-ground-contact-assets/main/entities/mechanical/rotacaster-r2-1258-95-s10/entity.json",
+      "canonical_url": "https://phynectra.com/en/entities/rotacaster-r2-1258-95-s10?version=1",
+      "api_url": "https://phynectra.com/api/v1/catalog/entities/rotacaster-r2-1258-95-s10?version=1"
     }
   ]
 }

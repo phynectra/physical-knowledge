@@ -1,0 +1,60 @@
+{
+  "schema_version": "phynectra.open-asset/1",
+  "entity_id": "v1-part:701126875f6c15c45d5dd9ec6f5ed38b",
+  "entity_slug": "v1-9b15cf5bcb77d384794b8c2c",
+  "entity_version": "v80",
+  "asset_id": "v1-part:701126875f6c15c45d5dd9ec6f5ed38b:spec-facts",
+  "asset_version": "v80",
+  "title": "FEETECH HD-1910-C001 — Structured Manufacturer Specification Fact Card",
+  "category": "actuators",
+  "manufacturer_or_brand": "FEETECH",
+  "model": "HD-1910-C001",
+  "evidence_role": {
+    "manufacturer_specification": [
+      "voltage: 5-8.4 V",
+      "torque: ~0.98 N*m @ 6 V (10 kgf*cm)",
+      "speed: 110 rpm (0.09 s/60 deg)",
+      "dimensions: 34 x 20 x 23 mm",
+      "mass: 22.5 +/- 2 g",
+      "interface: TTL serial bus"
+    ],
+    "published_third_party_measurement": [],
+    "independent_phynectra_measurement": [],
+    "not_verified": [
+      "Independent bench validation of stall torque, continuous torque, speed, or thermal derating",
+      "Dynamics/simulation parameter identification",
+      "Structured test conditions for speed and voltage extremes (catalog applicability=unknown)"
+    ]
+  },
+  "specifications": {
+    "voltage": "5–8.4 V",
+    "torque": "≈0.98 N·m @ 6 V (10 kgf·cm)",
+    "speed": "110 rpm (0.09 s/60°)",
+    "dimensions": "34 × 20 × 23 mm",
+    "mass": "22.5 ± 2 g",
+    "interface": "TTL serial bus"
+  },
+  "provenance": {
+    "publisher": "FEETECH",
+    "source_url": "https://github.com/ftservo/ftservo-wiki/blob/main/docs/en/products/models/hd-1910-c001/main.md",
+    "retrieved_at": "2026-12-07T19:18:45.012Z",
+    "phynectra_source_id": "v1-part-spec-source:c6c3e9fdf6eae10627a66423dd32313f",
+    "phynectra_source_version": "v80"
+  },
+  "files": [],
+  "excluded_files": [
+    {
+      "name": "Third-party CAD, datasheets, and images",
+      "reason": "Redistribution rights not established; fact-card contains only source-linked factual specification values."
+    }
+  ],
+  "rights": {
+    "package_metadata_license": "CC-BY-4.0 (Phynectra factual compilation)",
+    "upstream_source_terms": "Source-linked facts; original terms apply"
+  },
+  "phynectra_canonical_entry": {
+    "web_url": "https://phynectra.com/en/entities/v1-9b15cf5bcb77d384794b8c2c?version=v80",
+    "discovery_url": "https://phynectra.com/.well-known/phynectra.json",
+    "entity_api_url": "https://phynectra.com/api/v1/catalog/entities/v1-part:701126875f6c15c45d5dd9ec6f5ed38b?version=v80"
+  }
+}
