@@ -6,27 +6,40 @@
   "asset_id": "phynectra:robotics:so101-follower",
   "asset_slug": "so101-follower-menagerie",
   "asset_version": "M05-A01-RC2",
+  "benchmark_evidence_id": "phynectra:evidence:v2:so101-whole-arm-teleop-replay",
+  "benchmark_evidence_version": "1",
   "crosswalk_asset_id": "phynectra:robotics:soarm100-so101-urdf-calibration-crosswalk",
   "crosswalk_asset_version": "M06-K01",
-  "title": "The Robot Studio SO-101 Follower — V2 Canonical Index & Simulation Reference",
+  "bom_asset_id": "kns01:asset:okh-so101-stl-bom",
+  "bom_asset_version": "KN-S01-B155",
+  "actuator_entity_id": "phynectra:entity:feetech:sts3215",
+  "actuator_entity_version": "OP-W02-K01",
+  "title": "The Robot Studio SO-101 Follower — V2 Index & 10-Dataset Open-Loop Replay Benchmark",
   "category": "robots",
   "manufacturer_or_brand": "The Robot Studio",
   "model": "SO-101 Follower",
   "evidence_role": {
     "upstream_open_simulation_assets": [
       "MuJoCo Menagerie robotstudio_so101 MJCF/meshes (Apache-2.0, linked upstream)",
-      "MuJoCo Playground / LeRobot SO-101 simulation & URDF calibration crosswalk metadata (M06-K01)"
+      "TheRobotStudio SO-ARM100 official STLs, URDF & BOM (kns01:asset:okh-so101-stl-bom@KN-S01-B155)",
+      "SO-101 URDF calibration crosswalk metadata (M06-K01)"
     ],
     "phynectra_software_replay": [
-      "Pinned 6-DOF synthetic simulation replay reference (M05-A01-RC2)"
+      "10-dataset (100-episode) open-loop whole-arm MuJoCo 4.1.0 replay benchmark across 8 actuator models (data/so101_v2_whole_arm_benchmark.csv; BAM 12V M6 + PR #29: 9.90 mm / 1.661 deg, vssinghh: 11.13 mm, menagerie#368: 11.26 mm vs stock 24.44 mm)"
     ],
     "independent_phynectra_hardware_measurement": [],
     "not_verified": [
-      "Whole-arm physical sim-to-real validation on exact FEETECH ST-3215-C001 7.4 V hardware configuration",
-      "Real-world backlash, gear-ratio variant mismatch, and reversal error across C001 / C044 / C046 units"
+      "Physical hardware sim-to-real validation by Phynectra",
+      "Per-unit supply voltage, exact STS3215 SKU suffix (C001/C044/C046/C049), and live register logs on public HF datasets"
     ]
   },
-  "files": [],
+  "files": [
+    {
+      "path": "data/so101_v2_whole_arm_benchmark.csv",
+      "media_type": "text/csv",
+      "license": "CC-BY-4.0"
+    }
+  ],
   "excluded_files": [
     {
       "name": "Upstream Menagerie meshes/URDFs",
@@ -35,12 +48,13 @@
   ],
   "rights": {
     "package_metadata_license": "CC-BY-4.0",
+    "benchmark_csv_license": "CC-BY-4.0",
     "upstream_model_license": "Apache-2.0 (MuJoCo Menagerie / Playground)"
   },
   "phynectra_canonical_entry": {
     "web_url": "https://phynectra.com/en/entities/the-robot-studio-so-101?version=1",
+    "actuator_web_url": "https://phynectra.com/en/entities/feetech-sts3215",
     "discovery_url": "https://phynectra.com/.well-known/phynectra.json",
-    "entity_api_url": "https://phynectra.com/api/v1/catalog/entities/the-robot-studio-so-101?version=1",
-    "model_asset_api_url": "https://phynectra.com/api/v1/catalog/knowledge/so101-follower-menagerie?version=M05-A01-RC2"
+    "entity_api_url": "https://phynectra.com/api/v1/catalog/entities/the-robot-studio-so-101?version=1"
   }
 }

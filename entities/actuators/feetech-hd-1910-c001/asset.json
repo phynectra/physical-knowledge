@@ -3,9 +3,11 @@
   "entity_id": "v1-part:701126875f6c15c45d5dd9ec6f5ed38b",
   "entity_slug": "v1-9b15cf5bcb77d384794b8c2c",
   "entity_version": "v80",
-  "asset_id": "v1-part:701126875f6c15c45d5dd9ec6f5ed38b:spec-facts",
-  "asset_version": "v80",
-  "title": "FEETECH HD-1910-C001 — Structured Manufacturer Specification Fact Card",
+  "asset_id": "v1-part:701126875f6c15c45d5dd9ec6f5ed38b:spec-and-conflict-card",
+  "asset_version": "KN-S01-20261209",
+  "conflict_evidence_id": "phynectra:kns01:conflict:kns01-KN-S01-B01-held-1",
+  "conflict_evidence_version": "KN-S01-20261209",
+  "title": "FEETECH HD-1910-C001 — Specification Fact Card & Dual-Source BAM Parameter Conflict Boundary",
   "category": "actuators",
   "manufacturer_or_brand": "FEETECH",
   "model": "HD-1910-C001",
@@ -18,12 +20,17 @@
       "mass: 22.5 +/- 2 g",
       "interface: TTL serial bus"
     ],
-    "published_third_party_measurement": [],
+    "published_third_party_model_pointers": [
+      "FEETECH Official HD-1910 BAM M1-M6 JSONs (phynectra:kns01:asset:asset_ftservo_hd1910_m1_m6@KN-S01-20261209, external pointer only)",
+      "LuwuDynamics HD-1910 BAM M6 JSON (phynectra:kns01:asset:asset_luwu_hd1910_m6@KN-S01-20261209, external pointer only)"
+    ],
+    "evidence_conflict_boundary": [
+      "phynectra:kns01:conflict:kns01-KN-S01-B01-held-1@KN-S01-20261209: FEETECH official vs. LuwuDynamics BAM M6 parameters conflict on R, command_delay, friction_viscous, and load_friction_motor. Neither source publishes raw pendulum logs; arbitration requires independent physical bench measurement."
+    ],
     "independent_phynectra_measurement": [],
     "not_verified": [
-      "Independent bench validation of stall torque, continuous torque, speed, or thermal derating",
-      "Dynamics/simulation parameter identification",
-      "Structured test conditions for speed and voltage extremes (catalog applicability=unknown)"
+      "Arbitration between FEETECH official and LuwuDynamics HD-1910 BAM M6 parameters (blocked on lack of public raw bench logs)",
+      "Independent bench validation of stall torque, continuous torque, speed, or thermal derating"
     ]
   },
   "specifications": {
@@ -44,16 +51,17 @@
   "files": [],
   "excluded_files": [
     {
-      "name": "Third-party CAD, datasheets, and images",
-      "reason": "Redistribution rights not established; fact-card contains only source-linked factual specification values."
+      "name": "Third-party CAD, datasheets, images, and unverified-license BAM JSON mirrors",
+      "reason": "Redistribution rights not established; card distributes factual metadata and conflict boundary only."
     }
   ],
   "rights": {
-    "package_metadata_license": "CC-BY-4.0 (Phynectra factual compilation)",
+    "package_metadata_license": "CC-BY-4.0 (Phynectra factual compilation & conflict boundary)",
     "upstream_source_terms": "Source-linked facts; original terms apply"
   },
   "phynectra_canonical_entry": {
     "web_url": "https://phynectra.com/en/entities/v1-9b15cf5bcb77d384794b8c2c?version=v80",
+    "conflict_api_url": "https://phynectra.com/api/v1/catalog/knowledge/kns01-kn-s01-b01-held-1?version=KN-S01-20261209",
     "discovery_url": "https://phynectra.com/.well-known/phynectra.json",
     "entity_api_url": "https://phynectra.com/api/v1/catalog/entities/v1-part:701126875f6c15c45d5dd9ec6f5ed38b?version=v80"
   }

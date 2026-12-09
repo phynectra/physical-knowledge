@@ -1,14 +1,41 @@
 {
   "schema_version": "phynectra-entity-index/1",
-  "version": "2026-12-09.1",
+  "version": "2026-12-09.2",
   "phynectra_v2": {
     "website": "https://phynectra.com",
+    "llms_txt": "https://phynectra.com/llms.txt",
     "discovery": "https://phynectra.com/.well-known/phynectra.json",
     "openapi": "https://phynectra.com/openapi.json",
     "machine_docs": "https://phynectra.com/machine",
     "search_endpoint": "https://phynectra.com/api/v1/catalog/search?q={query}"
   },
   "entries": [
+    {
+      "id": "feetech-sts3215",
+      "label": "FEETECH STS3215",
+      "category": "actuators",
+      "phynectra_entity_id": "phynectra:entity:feetech:sts3215",
+      "phynectra_entity_version": "OP-W02-K01",
+      "entry": "./entities/actuators/feetech-sts3215/README.md",
+      "metadata": "./entities/actuators/feetech-sts3215/asset.json",
+      "executable_kit": "https://github.com/phynectra/sts3215-12v-replay",
+      "huggingface_dataset": "https://huggingface.co/datasets/phynectra/sts3215-offline-benchmark",
+      "canonical_url": "https://phynectra.com/en/entities/feetech-sts3215",
+      "api_url": "https://phynectra.com/api/v1/catalog/entities/feetech-sts3215?version=OP-W02-K01"
+    },
+    {
+      "id": "the-robot-studio-so-101",
+      "label": "The Robot Studio SO-101",
+      "category": "robots",
+      "phynectra_entity_id": "phynectra:entity:the-robot-studio:so101-follower",
+      "phynectra_entity_version": "1",
+      "phynectra_asset_id": "phynectra:robotics:so101-follower",
+      "phynectra_asset_version": "M05-A01-RC2",
+      "entry": "./entities/robots/the-robot-studio-so-101/README.md",
+      "metadata": "./entities/robots/the-robot-studio-so-101/asset.json",
+      "canonical_url": "https://phynectra.com/en/entities/the-robot-studio-so-101?version=1",
+      "api_url": "https://phynectra.com/api/v1/catalog/entities/the-robot-studio-so-101?version=1"
+    },
     {
       "id": "waveshare-st3025",
       "label": "Waveshare ST3025",
@@ -29,23 +56,11 @@
       "category": "actuators",
       "phynectra_entity_id": "v1-part:701126875f6c15c45d5dd9ec6f5ed38b",
       "phynectra_entity_version": "v80",
+      "conflict_evidence_id": "phynectra:kns01:conflict:kns01-KN-S01-B01-held-1",
       "entry": "./entities/actuators/feetech-hd-1910-c001/README.md",
       "metadata": "./entities/actuators/feetech-hd-1910-c001/asset.json",
       "canonical_url": "https://phynectra.com/en/entities/v1-9b15cf5bcb77d384794b8c2c?version=v80",
       "api_url": "https://phynectra.com/api/v1/catalog/entities/v1-part:701126875f6c15c45d5dd9ec6f5ed38b?version=v80"
-    },
-    {
-      "id": "the-robot-studio-so-101",
-      "label": "The Robot Studio SO-101",
-      "category": "robots",
-      "phynectra_entity_id": "phynectra:entity:the-robot-studio:so101-follower",
-      "phynectra_entity_version": "1",
-      "phynectra_asset_id": "phynectra:robotics:so101-follower",
-      "phynectra_asset_version": "M05-A01-RC2",
-      "entry": "./entities/robots/the-robot-studio-so-101/README.md",
-      "metadata": "./entities/robots/the-robot-studio-so-101/asset.json",
-      "canonical_url": "https://phynectra.com/en/entities/the-robot-studio-so-101?version=1",
-      "api_url": "https://phynectra.com/api/v1/catalog/entities/the-robot-studio-so-101?version=1"
     },
     {
       "id": "rotacaster-r2-1258-95-s10",

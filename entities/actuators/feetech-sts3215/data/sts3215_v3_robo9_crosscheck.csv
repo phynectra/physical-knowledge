@@ -1,0 +1,10 @@
+metric,source_or_model,value,unit,evidence_role,notes
+backlash,FEETECH datasheet claim,0.50,deg,manufacturer_specification,Claimed <= 0.5 deg
+backlash,Robo9 Zenodo 19261714 (STS3215-C018 12V),0.87,deg,third_party_measurement,~74% higher than datasheet claim (CC-BY-4.0)
+backlash,Menagerie / TRS MJCF backlash class,0.50,deg,simulation_model_parameter,+-0.5 deg (unused by default joints in Menagerie)
+torque_limit,FEETECH datasheet 12V stall,2.94,N*m,manufacturer_specification,Stall torque rating at 12 V
+torque_limit,Robo9 Zenodo 19261714 dynamic torque,1.47,N*m,third_party_measurement,Measured dynamic torque at 12 V (CC-BY-4.0)
+torque_limit,LeRobot default Max_Torque_Limit=500,1.47,N*m,firmware_register_setting,50% of 1000 cap matches Robo9 dynamic torque
+torque_limit,vssinghh/so101-mjlab forcerange,1.47,N*m,simulation_model_parameter,Matches Robo9 dynamic torque and LeRobot 50% cap
+torque_limit,Menagerie stock so101.xml forcerange,2.94,N*m,simulation_model_parameter,Uses datasheet stall torque
+torque_limit,TRS joints_properties.xml forcerange,3.35,N*m,simulation_model_parameter,Above datasheet 12 V stall rating

@@ -1,21 +1,24 @@
-# The Robot Studio SO-101 Follower — V2 Canonical Index & Simulation Reference
+# The Robot Studio SO-101 Follower — V2 Index & 10-Dataset Offline Replay Benchmark
 
 - **Phynectra Entity ID**: `phynectra:entity:the-robot-studio:so101-follower` (`version: 1`)
-- **Pinned Simulation Asset**: `phynectra:robotics:so101-follower` (`version: M05-A01-RC2`)
-- **URDF Calibration Crosswalk**: `phynectra:robotics:soarm100-so101-urdf-calibration-crosswalk` (`version: M06-K01`)
+- **Primary Actuator**: [FEETECH STS3215](../../actuators/feetech-sts3215/README.md) (`phynectra:entity:feetech:sts3215@OP-W02-K01`)
+- **Whole-Arm Replay Evidence**: `phynectra:evidence:v2:so101-whole-arm-teleop-replay` (`version: 1`)
 - **Canonical Page**: https://phynectra.com/en/entities/the-robot-studio-so-101?version=1
 - **Machine Discovery**: https://phynectra.com/.well-known/phynectra.json
-- **Metadata License**: `CC-BY-4.0` (upstream MuJoCo Menagerie / Playground models remain `Apache-2.0`)
+- **License**: `CC-BY-4.0` (benchmark summary CSV & metadata; upstream MuJoCo Menagerie / Playground remain `Apache-2.0`)
 
-## Evidence Role & Boundaries
+## Included Benchmark (`data/so101_v2_whole_arm_benchmark.csv`)
 
-- **Upstream open simulation models**: Links to pinned `MuJoCo Menagerie` (`robotstudio_so101`) and `SO-ARM100` / `LeRobot` URDF calibration crosswalks (`Apache-2.0`) without duplicating upstream meshes.
-- **Phynectra synthetic verification**: 6-DOF synthetic simulation smoke test (`M05-A01-RC2`).
-- **Not verified**: Physical hardware sim-to-real validation on exact `FEETECH ST-3215-C001` 7.4 V / `C044` / `C046` variants, firmware acceleration profiles, and reversal backlash (tracked in ongoing public-data offline actuator validation).
+Open-loop MuJoCo 4.1.0 replay across **10 independent public Hugging Face SO-101 datasets** (first 10 episodes each = 100 episodes; CC-BY-NC excluded; 9 at 30 fps ±33.3 ms and 1 at 20 fps ±50 ms; **third-party public-data offline replay, not proprietary hardware measurement**):
+
+- **`BAM 12V M6 (P=16) + PR #29 (reg 254/254)`**: **9.90 mm** moving tip RMS (**0.425×** stock `24.44 mm`), **1.661°** joint RMSE, **10/10** better than stock.
+- **`vssinghh/so101-mjlab` (pure MJCF)**: **11.13 mm** (**0.488×** stock), **2.127°** joint RMSE, **10/10** (must place `damping=1.34` in actuator `kv`, not passive `dof_damping`).
+- **`mujoco_menagerie#368` (pure MJCF PID)**: **11.26 mm** (**0.508×** stock), **1.924°** joint RMSE, **10/10**.
+- **Menagerie stock (`kp=998.22`)**: **24.44 mm**, **3.548°** joint RMSE.
 
 ## Fetch Exact Version via Phynectra V2 API
 
 ```bash
 curl -sS "https://phynectra.com/api/v1/catalog/entities/the-robot-studio-so-101?version=1"
-curl -sS "https://phynectra.com/api/v1/catalog/knowledge/so101-follower-menagerie?version=M05-A01-RC2"
+curl -sS "https://phynectra.com/api/v1/catalog/entities/feetech-sts3215?version=OP-W02-K01"
 ```

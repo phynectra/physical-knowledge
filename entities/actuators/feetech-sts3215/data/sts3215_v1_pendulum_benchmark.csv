@@ -1,0 +1,9 @@
+model,simulator,voltage_v,firmware_profile,kp,mae_mrad,mae_deg,rmse_deg,p95_deg,notes
+BAM 12V M6 (ref ODE),BAM ODE,12.0,disabled (reg 85=0/41=0),8,10.48,0.601,1.184,2.414,Matches Rhoban/bam PR #20 (10.5 mrad); 24 held-out trials
+BAM 12V M6 (MuJoCo CPU),MuJoCo 4.1.0,12.0,disabled (reg 85=0/41=0),8,10.67,0.611,1.180,3.134,Zero regression on PR #29 commit 97450efe
+BAM 12V M1 (ref ODE),BAM ODE,12.0,disabled (reg 85=0/41=0),8,20.78,1.190,3.797,3.618,Linear motor baseline
+BAM 7.4V M6 (cross-voltage negative control),BAM ODE,7.4,disabled (reg 85=0/41=0),8,144.92,8.302,17.241,28.297,13.8x worse on 12 V bench; voltage regimes do not transfer
+vssinghh so101-mjlab (kv=1.34),MuJoCo 4.1.0,12.0,calibrated for LeRobot P=16/Acc=254,18.33,158.99,9.108,15.862,35.140,Out-of-regime on profile-disabled kp=8 bench
+TRS joints_properties.xml,MuJoCo 4.1.0,12.0,MJCF position actuator,17.8,198.58,11.377,17.004,37.481,Out-of-regime on profile-disabled kp=8 bench
+menagerie#368 so101_servo.xml,MuJoCo 4.1.0,12.0,calibrated for LeRobot P=16/Acc=254,pid,208.45,11.942,25.212,72.589,Out-of-regime on profile-disabled kp=8 bench
+Menagerie stock so101.xml,MuJoCo 4.1.0,12.0,stiff stock position actuator,998.22,219.16,12.556,18.010,37.951,Stock MuJoCo Menagerie default
