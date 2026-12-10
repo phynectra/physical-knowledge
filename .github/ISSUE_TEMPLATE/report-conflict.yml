@@ -1,0 +1,27 @@
+name: Report a parameter conflict or sim-to-real pitfall
+description: Flag mismatched datasheet/model values, register traps, or simulator field bugs.
+title: "[Conflict / Pitfall] "
+labels: ["conflict"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Hardware Model / Variant
+      placeholder: e.g. FEETECH HD-1910 (7.4 V) or STS3215 (12 V)
+    validations:
+      required: true
+  - type: textarea
+    id: discrepancy
+    attributes:
+      label: What conflicts or breaks?
+      description: Brief summary of the parameter mismatch, register behavior, or simulator pitfall.
+      placeholder: e.g. Datasheet claims X, model file uses Y, or field A behaves differently from field B.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source Links (commits, papers, logs, or PRs)
+      placeholder: https://...
+    validations:
+      required: true
